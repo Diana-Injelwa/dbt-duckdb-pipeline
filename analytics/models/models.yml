@@ -1,0 +1,32 @@
+models:
+  - name: job_postings
+    description: Cleaned postings
+    config:
+      persist_docs:
+        relation: true
+        columns: true
+    columns:
+      - name: job_id
+        description: The acraper's posting id
+
+  - name: jobs_per_month
+    description: Monthly posting count y role
+    config:
+      persist_docs:
+        relation: true
+        columns: true
+    columns:
+      - name: month
+        description: Month when the role was posted
+
+  - name: top_locations
+    description: Top 10 locations by posting count
+    config:
+      persist_docs:
+        relation: true
+        columns: true
+    columns:
+      - name: job_location
+        description: Posting location
+      - name: postings
+        description: Postings counted for the location
