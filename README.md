@@ -13,7 +13,7 @@ A public dbt + DuckDB pipeline over ~692k real job postings, rebuilt and republi
 | --- | --- | --- |
 | **dbt pipeline** | sources → cleaned model → insight marts | [analytics/models/](analytics/models/) |
 | **Data tests** | `unique` / `not_null` on every mart grain | [models.yml](analytics/models/models.yml) |
-| **Hosted dbt docs** | lineage, descriptions, column tests | [Live docs site](https://github.com/Diana-Injelwa/dbt-duckdb-pipeline)
+| **Hosted dbt docs** | lineage, descriptions, column tests | [Live docs site](https://diana-injelwa.github.io/dbt-duckdb-pipeline/)
 | **Public CI** |	build + test + publish on every push | [Actions workflow](https://github.com/Diana-Injelwa/dbt-duckdb-pipeline/actions)
 | **Environments** | local dev vs CI prod targets | [ci/profile.yml](ci/profiles.yml) |
 | **Published warehouse ** | one `ATTACH`, queryable by anyone | [Query it](https://github.com/Diana-Injelwa/dbt-duckdb-pipeline/releases/download/warehouse/prod.duckdb) |
@@ -72,9 +72,7 @@ SELECT * FROM monthly_summary;
 ```
 
 ## Docs
-Docs are generated with dbt docs generate and published to GitHub Pages:
-
-** []()**
+Docs are generated with dbt docs generate and published to GitHub Pages: **[diana-injelwa.github.io/dbt-duckdb-pipeline/](https://diana-injelwa.github.io/dbt-duckdb-pipeline/)**
 
 The site shows:
 
