@@ -14,8 +14,8 @@ A public dbt + DuckDB pipeline over ~692k real job postings, rebuilt and republi
 | **Data tests** | `unique` / `not_null` on every mart grain | [models.yml](analytics/models/models.yml) |
 | **Hosted dbt docs** | lineage, descriptions, column tests | [Live docs site](https://diana-injelwa.github.io/dbt-duckdb-pipeline/)
 | **Public CI** |	build + test + publish on every push | [Actions workflow](https://github.com/Diana-Injelwa/dbt-duckdb-pipeline/actions)
-| **Environments** | local dev vs CI prod targets | [ci/profile.yml](ci/profiles.yml) |
-| **Published warehouse ** | one `ATTACH`, queryable by anyone | [Query it](https://github.com/Diana-Injelwa/dbt-duckdb-pipeline/releases/download/warehouse/prod.duckdb) |
+| **Environments** | local `dev` vs CI `prod` targets | [ci/profile.yml](ci/profiles.yml) |
+| **Published warehouse** | one `ATTACH`, queryable by anyone | [Query it](https://github.com/Diana-Injelwa/dbt-duckdb-pipeline/releases/download/warehouse/prod.duckdb) |
 
 ## The dbt Pipeline
 Raw postings flow through three dbt layers — declared sources → cleaned staging views → insight marts — with tests gating every build. The DAG below is the whole flow:
